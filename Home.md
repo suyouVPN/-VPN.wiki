@@ -9,4 +9,4 @@ Welcome to the -VPN wiki!
 支持无限数量设备同时在线。
 8元流量包，轻量用户可以用一年，不好用随时退款。 
 欢迎下载试用：https://suyouapp.app/?invite_code=H9z86SZO 
-电频道报：https://t.me/syovpn可领取8折优惠券哟～
+电频道报：https://t.me/syovpn 可领取8折优惠券哟～
